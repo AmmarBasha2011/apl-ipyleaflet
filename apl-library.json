@@ -1,0 +1,20 @@
+{
+  "name": "ipyleaflet",
+  "package": "ipyleaflet",
+  "version": "1.0.0",
+  "title": "مكتبة ipyleaflet — مكتبة ipyleaflet للغة APL للغة APL",
+  "description": "مكتبة ipyleaflet للغة APL. كلمات عربية للغة APL تلف حزمة ipyleaflet.",
+  "entry": "ipyleaflet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipyleaflet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipyleaflet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipyleaflet"
+}
