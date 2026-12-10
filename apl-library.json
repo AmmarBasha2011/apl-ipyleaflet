@@ -3,7 +3,7 @@
  "package": "ipyleaflet",
  "version": "1.0.0",
  "title": "مكتبة ipyleaflet للغة APL",
- "description": "مكتبة ipyleaflet للغة APL. كلمات عربية للغة APL تلف حزمة ipyleaflet.",
+ "description": "خرائط تفاعلية داخل Jupyter بأسماء عربية: حركات الرياح وتحويل بيانات xarray.",
  "entry": "ipyleaflet_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
